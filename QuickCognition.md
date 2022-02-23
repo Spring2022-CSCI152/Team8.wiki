@@ -11,8 +11,9 @@ QuickCognition is a web based app that will allow users to create flashcards and
   * Test Cases:
       * User enters matching email and password = login into system
       * User enters matching email and incorrect password = user unable to login
-      * User enters incorrect email and correct password = user unable to login
-      * User enters incorrect email and incorrect password = user unable to login
+      * User enters incorrect email and correct password = user unable to login, error message "Invalid email or password"
+      * User enters incorrect email and incorrect password = user unable to login, error message "Invalid email or password"
+
 
 * Make/edit/delete flashcards: As a user I should be able to create flashcards by entering a set of text to be stored on each of 2 sides of the flashcard. I should also be able to make changes to existing flashcards I created and delete created flashcards. 
   * Test Cases:
