@@ -29,11 +29,17 @@ QuickCognition is a web based app that will allow users to create flashcards and
 
 * View flashcard sets: Users are able to view existing sets of flashcards in sequence (random or in order), with options to view the front, back, or both sides. 
   * Test Cases:
-      * Order is persistent
+      * User clicks 'next' button = the displayed flashcard changes to the next one in the set (assumes current card is not the last one in the set)
+      * User clicks 'next' button when displayed flashcard is the last in the set = the current card changes to be the first card in the set
+      * User clicks 'previous' button = the displayed flashcard changes to the previous one in the set (assumes current card is not the first one in the set)
+      * User clicks 'previous' button when displayed flashcard is the first in the set = the displayed flashcard changes to the last card in the set
+      * User clicks 'flip' button = the currently displayed card will show the side opposite to the side currently being shown
+      * User clicks home button = the user's current page is changed to the homepage
 
 * Users can study with flashcards by selecting the “matching” study method and a pre-existing set of cards. The user will then be shown two columns of flashcards from the set, with no duplicates among each column individually, with the columns being on opposing sides of the card (i.e. one column has fronts of cards and the other has backs). The user will be tasked with matching the front of a card from one column with the back of the same card in the other column. Once all cards have been selected, the user will be informed which selections were incorrect.
   * Test Cases:
-      * User answers all matches = match correctness is evaluated and incorrect answers are displayed 
+      * User makes a selection for all matches and clicks 'submit' button = match correctness is evaluated and popup with % score is displayed
+      * User clicks 'submit' button without making a selection for all matches = error message is displayed "Not all questions have been answered"
       * User selects correct match = no incorrect match notification upon evaluation
       * User selects incorrect match = user is notified of incorrect match upon evaluation 
 
